@@ -12,7 +12,7 @@
   </parent>
 
   <groupId>com.example</groupId>
-  <artifactId>hostelcomplaint</artifactId>
+  <artifactId>casestudy-4</artifactId>
   <version>1.0.0</version>
   <packaging>jar</packaging>
 
@@ -37,7 +37,8 @@
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-maven-plugin</artifactId>
         <configuration>
-          <mainClass>HostelComplaintApp</mainClass>
+          <!-- Fully qualified, because the file declares package com.example.shop -->
+          <mainClass>com.example.shop.ShopApplication</mainClass>
         </configuration>
       </plugin>
     </plugins>
